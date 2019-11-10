@@ -1,6 +1,6 @@
 * [Home](Home)
 * [Código](Código)
 * [Datasets](Datasets)
-* [Listado de metales](Listado de metales)
-* [Clasificación de los metales](Clasificación de los metales)
+* [Listado de metales](Listado-metales)
+* [Clasificación de los metales](Clasificacion-metales)
 * [Agradecimientos](Agradecimientos)
