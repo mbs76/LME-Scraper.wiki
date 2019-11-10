@@ -24,7 +24,6 @@
 * Lithium at the LME
 ### PRECIOUS METALS
 ![Precious metals](https://github.com/mbs76/LME-Scraper/blob/master/Pictures/318x135-LME-Gold-THB.jpg)
-* LMEprecious
 * LME Gold
 * LME Silver
 * LBMA Palladium
