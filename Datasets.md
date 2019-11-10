@@ -1,6 +1,6 @@
 ## Estructura del fichero lme.cvs
 
-Fichero con 4 columnas separadas por el carácter coma ',':
+Fichero con 4 columnas separadas por el carácter coma ','
 
 * Date: Fecha de la captura.
 * Product: Nombre del metal.
@@ -17,7 +17,7 @@ Formato de cada campo:
 
 ## Estructura del fichero lme_sorter.cvs
 
-Fichero con 5 columnas separadas por el carácter coma ',':
+Fichero con 5 columnas separadas por el carácter coma ','
 
 * Date: Fecha de la captura.
 * Product: Nombre del metal.
