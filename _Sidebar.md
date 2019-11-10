@@ -2,5 +2,5 @@
 * [Código](Código)
 * [Datasets](Datasets)
 * [Listado de metales](Listado-metales)
-* [Clasificación de los metales](Clasificacion-metales)
+* [Clasificación de los metales](Clasificación-metales)
 * [Agradecimientos](Agradecimientos)
