@@ -1,15 +1,35 @@
 ## Estructura del fichero lme.cvs
 
-* Date: Incluye la fecha de la captura.
-* Product: Metal a valorar.
+Fichero con 4 columnas separadas por el carácter coma ',':
+
+* Date: Fecha de la captura.
+* Product: Nombre del metal.
 * Currency: Moneda por la cual se valora.
-* Value: Valor económico en el mercado del producto a fecha. Formato según sistema anglosajón: la coma como separador de miles, el punto como separador de la parte decimal.
+* Value: Valor económico en el mercado del producto en una fecha determinada.
+
+Formato de cada campo:
+
+* Date - Fecha de la forma: dd mes aaaa
+* Product - Texto, valores: 'LME Aluminium', 'LME Copper', 'LME Zinc', 'LME Nickel', 'LME Lead', 'LME Tin', 'LME Aluminium Alloy', 'LME NASAAC', 'LME Cobalt', 'LME Gold', 'LME Silver', 'LME Steel Scrap', 'LME Steel Rebar'
+* Currency - Texto 
+* Value - Número según sistema anglosajón, la coma como separador de miles, el punto como separador de la parte decimal
+
 
 ## Estructura del fichero lme_sorter.cvs
 
-* Date: Incluye la fecha de la captura.
-* Product: Metal a valorar.
+Fichero con 5 columnas separadas por el carácter coma ',':
+
+* Date: Fecha de la captura.
+* Product: Nombre del metal.
 * Currency: Moneda por la cual se valora.
-* Value: Valor económico en el mercado del producto a fecha. Formato según sistema anglosajón: la coma como separador de miles, el punto como separador de la parte decimal.
-* Type: Valor que indica la familia a la que pertenece, para poder identificar la imagen
-descargada que le correspondería a dicho valor.
+* Value: Valor económico en el mercado del producto en una fecha determinada.
+* Type: Familia a la que pertenece
+
+Formato de cada campo:
+
+* Date - Fecha de la forma: dd mes aaaa
+* Product - Texto, valores: 'LME Aluminium', 'LME Copper', 'LME Zinc', 'LME Nickel', 'LME Lead', 'LME Tin', 'LME Aluminium Alloy', 'LME NASAAC', 'LME Cobalt', 'LME Gold', 'LME Silver', 'LME Steel Scrap', 'LME Steel Rebar'
+* Currency - Texto 
+* Value - Número según sistema anglosajón, la coma como separador de miles, el punto como separador de la parte decimal
+* Type - Texto, valores: 'Ferrous metals', 'Non ferrous metals', 'Minor metals', 'Precious metals'
+
