@@ -3,5 +3,5 @@
 * [Datasets](Datasets)
 * [Listado de metales](Listado-metales)
 * [Clasificación de los metales](Clasificación-metales)
-* [Herramientas analíticas](Herramientas-analíticas)
+* [Visualización](Visualización)
 * [Agradecimientos](Agradecimientos)
